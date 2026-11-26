@@ -1,5 +1,6 @@
 using RimWorld;
 using Verse;
+using Verse.AI;
 
 namespace HisaCat.DesignatedSurgeon
 {
@@ -18,14 +19,23 @@ namespace HisaCat.DesignatedSurgeon
 
         public static bool HasSurgeon(Bill_Medical bill) => GetSurgeon(bill) != null;
 
+        /// <summary>집도의를 지정합니다.</summary>
+        /// <remarks>
+        /// 해당 수술을 이미 진행 중인 림이 지정된 집도의와 다르면, 해당 림의 작업을 취소합니다.
+        /// </remarks>
         public static void Assign(Bill_Medical bill, Pawn surgeon)
         {
             if (bill == null || surgeon == null)
                 return;
 
             bill.SetPawnRestriction(surgeon);
+            InterruptUnassignedSurgeon(bill, surgeon);
         }
 
+        /// <summary>집도의 지정을 해제하여 누구나 수술할 수 있도록 합니다.</summary>
+        /// <remarks>
+        /// 이미 진행 중인 수술에는 영향을 주지 않습니다.
+        /// </remarks>
         public static void Unassign(Bill_Medical bill)
         {
             if (bill == null)
@@ -44,6 +54,30 @@ namespace HisaCat.DesignatedSurgeon
             if (surgeon != null) Assign(bill, surgeon);
 
             return bill;
+        }
+
+        /// <summary>
+        /// <paramref name="bill"/>을 현재 Job으로 수행 중이며 <paramref name="surgeon"/>이 아닌 림의 작업을 강제 중단합니다.
+        /// </summary>
+        private static void InterruptUnassignedSurgeon(Bill_Medical bill, Pawn surgeon)
+        {
+            // 의료 BillGiver는 Pawn 또는 Corpse. MapHeld로 맵을 얻는다.
+            Thing billGiver = bill.billStack?.billGiver as Thing;
+            Map map = billGiver?.MapHeld;
+            if (map == null) return;
+
+            foreach (Pawn pawn in map.mapPawns.AllPawnsSpawned)
+            {
+                if (pawn == null || pawn == surgeon || pawn.Dead)
+                    continue;
+
+                Job job = pawn.CurJob;
+                if (job == null || job.bill != bill)
+                    continue;
+
+                // 집도의 지정에 따라 기존 작업을 강제로 중단합니다.
+                pawn.jobs?.EndCurrentJob(JobCondition.InterruptForced);
+            }
         }
     }
 }

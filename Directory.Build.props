@@ -5,7 +5,7 @@
 
 		<ModName>Designated Surgeon</ModName>
 		<ModProjectName>DesignatedSurgeon</ModProjectName>
-		<ModVersion>1.0.0</ModVersion>
+		<ModVersion>1.1.0</ModVersion>
 		<ModAuthors>HisaCat</ModAuthors>
 		<ModCompany>$(ModAuthors)</ModCompany>
 	</PropertyGroup>
