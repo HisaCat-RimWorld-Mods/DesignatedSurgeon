@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <!-- General -->
+    <DesignatedSurgeon>Designated Surgeon</DesignatedSurgeon>
+
+    <!-- Settings -->
+    <DesignatedSurgeon.Settings.SortByMedicalSkill>의료 기술 높은 순으로 정렬</DesignatedSurgeon.Settings.SortByMedicalSkill>
+    <DesignatedSurgeon.Settings.SortByMedicalSkillTip>집도의 후보 메뉴에서 의료 기술이 높은 정착민을 위에 표시됩니다.</DesignatedSurgeon.Settings.SortByMedicalSkillTip>
+    <DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeath>집도의 사망 시 지정된 수술 취소</DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeath>
+    <DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeathTip>활성화 시 집도의가 죽었을 때 해당 수술 계획을 취소합니다.\n비활성화 시 집도의 지정만 해제되어, 누구나 해당 수술을 할 수 있게 됩니다.</DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeathTip>
+    <DesignatedSurgeon.Settings.ResetToDefaults>기본값으로 재설정</DesignatedSurgeon.Settings.ResetToDefaults>
+
+    <!-- UI -->
+    <DesignatedSurgeon.UI.AssignSurgeon>집도의 지정</DesignatedSurgeon.UI.AssignSurgeon>
+    <DesignatedSurgeon.UI.AnySurgeon>아무나</DesignatedSurgeon.UI.AnySurgeon>
+    <DesignatedSurgeon.UI.SurgeonLabel>집도의: {0}</DesignatedSurgeon.UI.SurgeonLabel>
+    <DesignatedSurgeon.UI.CandidateLabel>{0} (의료 {1})</DesignatedSurgeon.UI.CandidateLabel>
+    <DesignatedSurgeon.UI.NoCandidates>의료 작업이 활성화된 정착민이 없습니다.</DesignatedSurgeon.UI.NoCandidates>
+    <DesignatedSurgeon.UI.SurgeonButtonTip>집도의를 지정하거나 아무나로 두어 지정을 해제합니다.</DesignatedSurgeon.UI.SurgeonButtonTip>
+
+    <!-- Messages -->
+    <DesignatedSurgeon.Message.SurgeryCancelledSurgeonDied>{0}(이)가 사망하여 "{1}" 수술이 취소되었습니다.</DesignatedSurgeon.Message.SurgeryCancelledSurgeonDied>
+    <DesignatedSurgeon.Message.SurgeonClearedSurgeonDied>{0}(이)가 사망하여 "{1}" 수술의 집도의 제한이 해제되었습니다.</DesignatedSurgeon.Message.SurgeonClearedSurgeonDied>
+
+</LanguageData>

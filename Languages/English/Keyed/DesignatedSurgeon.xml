@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <!-- General -->
+    <DesignatedSurgeon>Designated Surgeon</DesignatedSurgeon>
+
+    <!-- Settings -->
+    <DesignatedSurgeon.Settings.SortByMedicalSkill>Sort by medical skill (highest first)</DesignatedSurgeon.Settings.SortByMedicalSkill>
+    <DesignatedSurgeon.Settings.SortByMedicalSkillTip>Lists colonists with higher Medical skill at the top of the surgeon candidate menu.</DesignatedSurgeon.Settings.SortByMedicalSkillTip>
+    <DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeath>Cancel designated surgeries if the surgeon dies</DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeath>
+    <DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeathTip>When enabled, cancels the surgery bill if the assigned surgeon dies.\nWhen disabled, only clears the surgeon assignment so anyone can perform that surgery.</DesignatedSurgeon.Settings.CancelSurgeryOnSurgeonDeathTip>
+    <DesignatedSurgeon.Settings.ResetToDefaults>Reset to defaults</DesignatedSurgeon.Settings.ResetToDefaults>
+
+    <!-- UI -->
+    <DesignatedSurgeon.UI.AssignSurgeon>Assign Surgeon</DesignatedSurgeon.UI.AssignSurgeon>
+    <DesignatedSurgeon.UI.AnySurgeon>Anyone</DesignatedSurgeon.UI.AnySurgeon>
+    <DesignatedSurgeon.UI.SurgeonLabel>Surgeon: {0}</DesignatedSurgeon.UI.SurgeonLabel>
+    <DesignatedSurgeon.UI.CandidateLabel>{0} (Medical {1})</DesignatedSurgeon.UI.CandidateLabel>
+    <DesignatedSurgeon.UI.NoCandidates>No colonists with Doctor work enabled.</DesignatedSurgeon.UI.NoCandidates>
+    <DesignatedSurgeon.UI.SurgeonButtonTip>Assign a surgeon, or choose Anyone to clear the assignment.</DesignatedSurgeon.UI.SurgeonButtonTip>
+
+    <!-- Messages -->
+    <DesignatedSurgeon.Message.SurgeryCancelledSurgeonDied>{0} died, so the surgery "{1}" was cancelled.</DesignatedSurgeon.Message.SurgeryCancelledSurgeonDied>
+    <DesignatedSurgeon.Message.SurgeonClearedSurgeonDied>{0} died, so the surgeon restriction for "{1}" was cleared.</DesignatedSurgeon.Message.SurgeonClearedSurgeonDied>
+
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Designated Surgeon</name>
+    <author>HisaCat</author>
+    <packageId>cat.hisa.rimworld.mod.DesignatedSurgeon</packageId>
+    <modVersion>1.0.0</modVersion>
+    <url>https://github.com/HisaCat-RimWorld-Mods/DesignatedSurgeon</url>
+    <supportedVersions>
+        <li>1.4</li>
+        <li>1.5</li>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <description>A RimWorld QoL mod that lets you assign a specific surgeon to individual surgery bills.
+
+Unlike global auto-assignment mods, unassigned surgeries and ordinary medical care keep vanilla behavior. Only the surgeries you mark are restricted to the chosen doctor.
+
+[b]Features[/b]
+- Assign a surgeon per surgery bill (Surgeon: Anyone / Surgeon: Name (Medical N)).
+- Candidate menu lists colonists with Doctor work enabled, including medical skill.
+- Change or clear the assignment later from the same button (Anyone clears the restriction).
+- Works with the vanilla health/surgery UI.
+- Optional [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902]Nice Health Tab[/url] support (Assign Surgeon under NHT Assign/Cancel; NHT is not required).
+- Settings: sort candidates by medical skill; cancel designated surgeries if the surgeon dies.
+
+Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+
+[b]Save compatibility[/b]
+This mod does not modify save files, so you can add or remove it at any time.
+If you remove the mod, any surgeon restrictions already set remain in place. Without this mod’s UI there is no way to clear them, so cancel those surgeries and register them again if needed.
+    </description>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Andromeda.NiceHealthTab</li>
+    </loadAfter>
+</ModMetaData>
