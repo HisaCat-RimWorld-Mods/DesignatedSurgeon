@@ -43,3 +43,10 @@ If you remove the mod, any surgeon restrictions already set remain in place. Wit
 ## License
 
 - MIT
+
+## AI Usage Disclosure
+
+This mod was independently planned, designed, and its core functionality implemented by the author.
+AI was used to assist with analyzing the game's internal logic and certain repetitive tasks. All code and work results were personally reviewed and verified by the author.
+
+The Workshop preview image and icon were generated using AI.
